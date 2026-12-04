@@ -1,0 +1,19 @@
+Put your X-Wing game files HERE
+=================================
+
+Put your own X-Wing game data in this folder:
+- 1993 DOS, 1998 Windows, or Collector's Series edition
+
+The following must be DIRECTLY inside this folder:
+  CLASSIC/     (129 .XWI + 122 .BRF files)
+  MISSION/     (141 .XWI + 134 .BRF files)
+  RESOURCE/    (186 .LFD files)
+  TOUR1.XID, TOUR2.XID, TOUR3.XID, TOUR4.XID, TOUR5.XID
+  (Tour IV = Imperial Pursuit, Tour V = B-Wing)
+
+The launcher points the engine at this folder (--xw98-data).
+Game data is NOT included in this port - you must supply your own
+legally owned copy. This file is only a placeholder; you may delete it.
+
+Note: in-flight CD music needs Track02/03/07.ogg in a MUSIC/ folder
+here (original CD audio tracks, not the WAV files in the data tree).

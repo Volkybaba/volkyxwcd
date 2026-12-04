@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./VolkyXWCD.sh</path>
+    <name>VolkyXWCD</name>
+    <desc>OpenXW reimplementation running Star Wars: X-Wing (1993, 1998 Windows edition), native aarch64 Vulkan port. No game data included.</desc>
+    <releasedate>19930225T000000</releasedate>
+    <developer>elyosh (OpenXW)</developer>
+    <publisher>LucasArts</publisher>
+    <genre>Simulation</genre>
+  </game>
+</gameList>
